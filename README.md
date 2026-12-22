@@ -1,8 +1,6 @@
 # Hi, I'm Linda
 
-Front-end and full-stack developer, and final-year Computer Science student at An-Najah National University. I like building web products that are clear, quick and good to use.
-
-**Open to internships and junior roles.** Graduating January 2027.
+Full-stack developer focused on building modern web applications, AI-powered solutions, and digital products. Experienced in front-end and back-end development, with an interest in creating scalable, intuitive, and user-centered solutions.
 
 [Portfolio](https://lindasharaf.github.io/) · [LinkedIn](https://www.linkedin.com/in/linda-sharaf) · [Email](mailto:lindasharaf@hotmail.com)
 
